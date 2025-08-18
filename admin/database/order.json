@@ -1,0 +1,24 @@
+{
+    "order": {
+        "id_user": 10,
+        "name_user": "Khaledggg",
+        "email_user": "aelhagar375@gmail.com",
+        "address": "Nasr City",
+        "phone": "01207408949",
+        "notes": "your site is very good",
+        "items": [
+            {
+                "id": 14,
+                "name": "samsung A70 ",
+                "price": "30000",
+                "quantity": 1
+            },
+            {
+                "id": 11,
+                "name": "sumsung watch",
+                "price": "8000",
+                "quantity": 1
+            }
+        ]
+    }
+}

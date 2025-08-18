@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "username": "Ahmed Elhagar",
+        "email": "ahmedelhagar225@gmail.com",
+        "password": "$2y$10$7Qcl6SRVIauU5t781f\/YmeSBmcMbvpNOJdIdO\/vl5C38O8f\/15xMm",
+        "premission": "owner"
+    },
+    {
+        "id": 2,
+        "username": "mohamed Elhagar",
+        "email": "aelhagar375@gmail.com",
+        "password": "$2y$10$x.vLTT1vb5qr216WtILpsOeelwU4nswzo5AXKTa9i4DzpWr8MCXjm",
+        "premission": "user"
+    },
+    {
+        "id": 3,
+        "username": "Asmaa Khaled",
+        "email": "asmaa18@gmail.com",
+        "password": "$2y$10$zVmIIVpKVWahAd9OtvIkBuHGWhH89DlgHffwVoadS6CYSkeZY8F9m",
+        "premission": "user"
+    },
+    {
+        "id": 4,
+        "username": "saad",
+        "email": "saad11@gmail.com",
+        "password": "$2y$10$9IbUO6aKBRVSuEsm1qScNeLsFBlpXfAmANuhK3c96ZzHazquUfFwu",
+        "premission": "admin"
+    },
+    {
+        "id": 5,
+        "username": "hude",
+        "email": "hude@gmail.com",
+        "password": "$2y$10$WLmt4sK.MhAgi6f\/iuBNFehyOF.KLDP29Vit6lzMxHuC0Ggn7UtxK",
+        "premission": "admin"
+    }
+]

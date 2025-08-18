@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "name": "dell latitude E6540",
+        "price": "20000",
+        "category": "labtop",
+        "brand": "dell",
+        "description": " dell latitude E6540dell latitude E6540dell latitude E6540dell latitude E6540dell latitude E6540   ",
+        "count": "20",
+        "image": "1754936265744161Dw1LQziNL._AC_SX679_.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Apple 2023 ",
+        "price": "92000",
+        "category": "labtop",
+        "brand": "mac",
+        "description": " Apple 2023 MacBook Pro laptop Apple 2023 MacBook Pro laptop Apple 2023 MacBook Pro laptop ",
+        "count": "10",
+        "image": "17549363078645151feQ7mwboL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+        "id": 3,
+        "name": "oppo reno12",
+        "price": "12000",
+        "category": "phone",
+        "brand": "oppo",
+        "description": " oppo reno12oppo reno12oppo reno12oppo reno12oppo reno12",
+        "count": "18",
+        "image": "17549363801280171HZzmt-4EL._AC_SY679_.jpg"
+    },
+    {
+        "id": 5,
+        "name": "tablet galaxcy s9",
+        "price": "30000",
+        "category": "tablet",
+        "brand": "oppo",
+        "description": " tablet sumsung galaxcy s9tablet sumsung galaxcy s9tablet sumsung galaxcy s9tablet sumsung galaxcy s9",
+        "count": "12",
+        "image": "17549386794069051ZHwTnpj8L._AC_SX679_.jpg"
+    },
+    {
+        "id": 7,
+        "name": "oppe A3s",
+        "price": "55000",
+        "category": "phone",
+        "brand": "oppo",
+        "description": "Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q Dolorum architecto q  ",
+        "count": "5",
+        "image": "17549439268428881h_tuauvvl._ac_sl1500_.jpg"
+    },
+    {
+        "id": 8,
+        "name": "iphone 16 pro max",
+        "price": "45000",
+        "category": "phone",
+        "brand": "rolex",
+        "description": " iphone 16 pro maxiphone 16 pro maxiphone 16 pro maxiphone 16 pro maxiphone 16 pro max",
+        "count": "5",
+        "image": "17550844049924361HKXQGjscL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+        "id": 9,
+        "name": "sumsung calaxy A30",
+        "price": "18000",
+        "category": "phone",
+        "brand": "sumsung",
+        "description": "sumsung calaxy A30 sumsung calaxy A30 sumsung calaxy A30 sumsung calaxy A30 sumsung calaxy A30sumsung calaxy A30 ",
+        "count": "15",
+        "image": "175508488928035s-l960 (4).webp"
+    },
+    {
+        "id": 10,
+        "name": "MAC book",
+        "price": "500",
+        "category": "labtop",
+        "brand": "mac",
+        "description": "MAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC bookMAC book",
+        "count": "4",
+        "image": "17550855936473651feQ7mwboL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+        "id": 11,
+        "name": "sumsung watch",
+        "price": "8000",
+        "category": "wristwatches",
+        "brand": "sumsung",
+        "description": "sumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watchsumsung watch",
+        "count": "5",
+        "image": "175508526857969shopping (1).webp"
+    },
+    {
+        "id": 12,
+        "name": "DELL Victus 16- Gaming ",
+        "price": "35000",
+        "category": "labtop",
+        "brand": "dell",
+        "description": " DELL Victus 16-r0073cl Gaming Laptop DELL Victus 16-r0073cl Gaming Laptop DELL Victus 16-r0073cl Gaming Laptop DELL Victus 16-r0073cl Gaming Laptop  ",
+        "count": "5",
+        "image": "17550853905752851JPGWdLj-L._AC_SX679_.jpg"
+    },
+    {
+        "id": 13,
+        "name": "iphone 14 pro max",
+        "price": "35000",
+        "category": "phone",
+        "brand": "rolex",
+        "description": " iphone 14 pro maxiphone 14 pro maxiphone 14 pro maxiphone 14 pro maxiphone 14 pro maxiphone 14 pro maxiphone 14 pro maxiphone 14 pro max",
+        "count": "5",
+        "image": "175508544779843download_3_92294658-5183-4d84-9e9d-5ab069b695ab.webp"
+    },
+    {
+        "id": 14,
+        "name": "samsung A70 ",
+        "price": "30000",
+        "category": "phone",
+        "brand": "sumsung",
+        "description": "samsung ",
+        "count": "55",
+        "image": "175508581751507719V+ugIWmL._AC_UY327_FMwebp_QL65_.webp"
+    }
+]
